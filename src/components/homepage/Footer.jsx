@@ -4,10 +4,7 @@ export default function Footer() {
       <div className="absolute -top-16 left-1/2 h-40 w-40 -translate-x-1/2 rounded-full border border-emerald-400/30 bg-emerald-900/70 blur-[1px]" aria-hidden="true" />
       <div className="relative mx-auto flex w-full max-w-6xl flex-col gap-5 px-6 py-7 md:flex-row md:items-center md:justify-between">
         <div className="text-left">
-          <p className="text-sm font-semibold tracking-wide text-emerald-300">
-            Powered by Arieri&apos;s World
-          </p>
-          <p className="mt-1 text-xs text-emerald-100/70">Copyright © 2026 Arieri&apos;s World</p>
+          <p className="text-xs text-emerald-100/70">Copyright © 2026 Arieri&apos;s World</p>
         </div>
 
         <nav aria-label="Quick links" className="flex flex-wrap gap-3 text-sm">

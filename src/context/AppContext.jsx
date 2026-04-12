@@ -2,9 +2,9 @@ import { useMemo, useState } from 'react'
 import { getRecipeById, recipeTotal } from '../data/recipes'
 import AppContext from './app-context'
 
-const TIMETABLE_KEY = 'fooodie_timetable_v1'
-const AUTH_KEY = 'fooodie_auth_v1'
-const CART_KEY = 'fooodie_cart_v1'
+const TIMETABLE_KEY = 'biteflux_timetable_v1'
+const AUTH_KEY = 'biteflux_auth_v1'
+const CART_KEY = 'biteflux_cart_v1'
 
 function readLocal(key, fallback) {
   try {

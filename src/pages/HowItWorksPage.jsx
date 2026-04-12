@@ -4,7 +4,7 @@ export default function HowItWorksPage() {
       <section className="rounded-3xl border border-emerald-900/20 bg-white p-6 shadow-[0_16px_28px_rgba(0,0,0,0.08)]">
         <h1 className="text-3xl font-bold text-slate-900">How It Works</h1>
         <p className="mt-3 max-w-3xl text-sm text-slate-700">
-          Fooodie helps you move from location pinning to checkout with zero guesswork. Pin your location first, get recipes
+          Biteflux helps you move from location pinning to checkout with zero guesswork. Pin your location first, get recipes
           based on ingredient availability in that area for instant choice, then use Weekly Timetable for planning while delivery happens daily.
         </p>
 
@@ -25,7 +25,7 @@ export default function HowItWorksPage() {
               className="mb-3 h-36 w-full rounded-xl object-cover"
             />
             <h2 className="text-lg font-bold text-orange-700">🍲 Step 2: Get Recipes by Availability</h2>
-            <p className="mt-2 text-sm text-slate-700">This is the instant feature for deciding what to take now. Fooodie returns recipes where ingredients are available in your pinned location.</p>
+            <p className="mt-2 text-sm text-slate-700">This is the instant feature for deciding what to take now. Biteflux returns recipes where ingredients are available in your pinned location.</p>
           </article>
           <article className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
             <img

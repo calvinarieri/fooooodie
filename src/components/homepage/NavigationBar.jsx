@@ -41,9 +41,9 @@ export default function NavigationBar() {
         <Link
           to="/"
           className="inline-flex items-center gap-2 text-3xl font-extrabold tracking-tight text-emerald-800 md:text-4xl"
-          aria-label="fooodie home"
+          aria-label="biteflux home"
         >
-          fooodie
+          biteflux
           <svg viewBox="0 0 24 24" className="h-6 w-6 text-emerald-600 md:h-7 md:w-7" fill="currentColor" aria-hidden="true">
             <path d="M20 4c-8.6.2-13.6 4.7-15.6 11.5c-1.3 4.4 1.7 5.9 4.8 4.4c5.8-2.7 9.2-8.6 10.8-15.9ZM6.8 20.6c.3-2.4 1.5-5.8 4.5-8.6l1.4 1.5c-2.5 2.3-3.5 5.1-3.8 7.4l-2.1-.3Z" />
           </svg>
